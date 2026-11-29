@@ -2,8 +2,8 @@ name: Uzupełnij kolejkę Buffer
 
 on:
   schedule:
-    # Środa i niedziela 18:37 UTC = 19:37 zimą / 20:37 latem (czas polski)
-    - cron: "37 18 * * 0,3"
+    # Codziennie 18:37 UTC = 19:37 zimą / 20:37 latem (czas polski)
+    - cron: "37 18 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

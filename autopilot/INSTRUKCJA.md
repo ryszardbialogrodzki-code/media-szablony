@@ -1,6 +1,6 @@
 # Autopilot Buffer – instrukcja
 
-Autopilot sam uzupełnia kolejkę postów w Buffer **w środę i w niedzielę wieczorem**
+Autopilot sam uzupełnia kolejkę postów w Buffer **codziennie wieczorem**
 (ok. 19:37 zimą, 20:37 latem). Działa na GitHubie, więc Twój komputer może być wyłączony.
 
 Przy każdym uruchomieniu:
