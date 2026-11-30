@@ -62,6 +62,20 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-11-30 18:00 | TikTok | film | student-os/filmy/wersja_A.mp4 |
 | 2026-12-02 18:00 | TikTok | film | planer-slubny/filmy/wersja_A.mp4 |
 | 2026-12-02 18:00 | YT | film | student-os/filmy/wersja_A.mp4 |
+| 2026-12-01 08:30 | IG | story | student-os/stories/01_hook.png |
+| 2026-12-01 18:00 | IG | reels | planer-slubny/filmy/wersja_A.mp4 |
+| 2026-12-02 08:30 | IG | story | planer-slubny/stories/01_hook.png |
+| 2026-12-02 11:00 | IG | post | student-os/posty/01_chaos (8) |
+| 2026-12-02 20:30 | IG | story | second-brain/stories/06_cta.png |
+| 2026-12-03 08:30 | IG | story | premium/stories/02_funkcja.png |
+| 2026-12-03 12:30 | IG | reels | second-brain/filmy/wersja_C.mp4 |
+| 2026-12-03 18:00 | IG | reels | premium/filmy/wersja_C.mp4 |
+| 2026-12-03 20:30 | IG | story | student-os/stories/06_cta.png |
+| 2026-12-04 08:30 | IG | story | planer-slubny/stories/02_terminy.png |
+| 2026-12-04 18:00 | TikTok | film | second-brain/filmy/wersja_B.mp4 |
+| 2026-12-04 18:00 | YT | film | planer-slubny/filmy/wersja_A.mp4 |
+| 2026-12-07 18:00 | TikTok | film | premium/filmy/wersja_B.mp4 |
+| 2026-12-07 18:00 | YT | film | second-brain/filmy/wersja_C.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.

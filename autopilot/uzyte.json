@@ -63,6 +63,105 @@
       "typ": "film",
       "data": "2026-12-02T18:00:00+01:00",
       "id_posta": "6b073789c06d6883dadae0c8"
+    },
+    {
+      "plik": "student-os/stories/01_hook.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-01T08:30:00+01:00",
+      "id_posta": "6b0dd1a094bdb4cca7a36401"
+    },
+    {
+      "plik": "planer-slubny/filmy/wersja_A.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-01T18:00:00+01:00",
+      "id_posta": "6b0dd1a1bc4a143a84a3afde"
+    },
+    {
+      "plik": "planer-slubny/stories/01_hook.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-02T08:30:00+01:00",
+      "id_posta": "6b0dd1a1062c171fc0abd709"
+    },
+    {
+      "plik": "student-os/posty/01_chaos",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-02T11:00:00+01:00",
+      "id_posta": "6b0dd1a1bc4a143a84a3b032",
+      "slajdy": 8
+    },
+    {
+      "plik": "second-brain/stories/06_cta.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-02T20:30:00+01:00",
+      "id_posta": "6b0dd1a2fc91ebcfead7e5b4"
+    },
+    {
+      "plik": "premium/stories/02_funkcja.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-03T08:30:00+01:00",
+      "id_posta": "6b0dd1a2c28125b0ae8fc360"
+    },
+    {
+      "plik": "second-brain/filmy/wersja_C.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-03T12:30:00+01:00",
+      "id_posta": "6b0dd1a2b616c948fb213ec5"
+    },
+    {
+      "plik": "premium/filmy/wersja_C.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-03T18:00:00+01:00",
+      "id_posta": "6b0dd1a3c28125b0ae8fc3af"
+    },
+    {
+      "plik": "student-os/stories/06_cta.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-03T20:30:00+01:00",
+      "id_posta": "6b0dd1a394bdb4cca7a3653c"
+    },
+    {
+      "plik": "planer-slubny/stories/02_terminy.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-04T08:30:00+01:00",
+      "id_posta": "6b0dd1a3bc4a143a84a3b0bd"
+    },
+    {
+      "plik": "second-brain/filmy/wersja_B.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-04T18:00:00+01:00",
+      "id_posta": "6b0dd1a4062c171fc0abd834"
+    },
+    {
+      "plik": "planer-slubny/filmy/wersja_A.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-04T18:00:00+01:00",
+      "id_posta": "6b0dd1a4062c171fc0abd869"
+    },
+    {
+      "plik": "premium/filmy/wersja_B.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-07T18:00:00+01:00",
+      "id_posta": "6b0dd1a494bdb4cca7a365ab"
+    },
+    {
+      "plik": "second-brain/filmy/wersja_C.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-07T18:00:00+01:00",
+      "id_posta": "6b0dd1a5062c171fc0abd8bd"
     }
   ]
 }
