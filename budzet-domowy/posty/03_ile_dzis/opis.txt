@@ -1,0 +1,11 @@
+Ile możesz dziś wydać? Jest na to prosty wzór.
+
+(limit na wydatki zmienne − wydane) ÷ dni do końca miesiąca
+
+Przykład: limit 2 000 zł, wydane 1 400 zł → zostało 600 zł. Do końca miesiąca 12 dni → 600 zł ÷ 12 = 50 zł na dziś.
+
+W szablonie Budżet Domowy 2027 ta kwota liczy się sama i zmienia po każdym wpisanym wydatku: „☀️ Możesz dziś wydać”.
+
+👉 Link w bio
+
+#budzetdomowy #finanseosobiste #oszczedzanie #wydatki #planowaniebudzetu #notion #szablonnotion #notiontemplate #budgeting #moneymanagement
