@@ -162,6 +162,21 @@
       "typ": "film",
       "data": "2026-12-07T18:00:00+01:00",
       "id_posta": "6b0dd1a5062c171fc0abd8bd"
+    },
+    {
+      "plik": "planer-slubny/posty/01_bez_chaosu",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-04T11:00:00+01:00",
+      "id_posta": "6b0f313c0dcb8ff424c8e6d5",
+      "slajdy": 8
+    },
+    {
+      "plik": "student-os/filmy/wersja_B.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-04T18:00:00+01:00",
+      "id_posta": "6b0f313c9c3d00269c6be318"
     }
   ]
 }
