@@ -212,6 +212,35 @@
       "typ": "film",
       "data": "2026-12-09T18:00:00+01:00",
       "id_posta": "6b10822b47f2388f2644051c"
+    },
+    {
+      "plik": "second-brain/stories/01_hook.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-06T10:00:00+01:00",
+      "id_posta": "6b11d3b4d0ba4718109cb556"
+    },
+    {
+      "plik": "budzet-domowy/posty/01_gdzie_ida_pieniadze",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-06T11:00:00+01:00",
+      "id_posta": "6b11d3b54626a6e3999a6de1",
+      "slajdy": 7
+    },
+    {
+      "plik": "second-brain/filmy/wersja_D.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-06T19:00:00+01:00",
+      "id_posta": "6b11d3b5851eede33fcf13c0"
+    },
+    {
+      "plik": "premium/stories/03_funkcja.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-07T08:30:00+01:00",
+      "id_posta": "6b11d3b64626a6e3999a6ff3"
     }
   ]
 }

@@ -84,6 +84,10 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-05 19:00 | IG | reels | budzet-domowy/filmy/wersja_A.mp4 |
 | 2026-12-09 18:00 | TikTok | film | student-os/filmy/wersja_B.mp4 |
 | 2026-12-09 18:00 | YT | film | premium/filmy/wersja_B.mp4 |
+| 2026-12-06 10:00 | IG | story | second-brain/stories/01_hook.png |
+| 2026-12-06 11:00 | IG | post | budzet-domowy/posty/01_gdzie_ida_pieniadze (7) |
+| 2026-12-06 19:00 | IG | reels | second-brain/filmy/wersja_D.mp4 |
+| 2026-12-07 08:30 | IG | story | premium/stories/03_funkcja.png |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
