@@ -277,6 +277,20 @@
       "typ": "film",
       "data": "2026-12-11T18:00:00+01:00",
       "id_posta": "6b131819e6d8f4e4b9a309dc"
+    },
+    {
+      "plik": "student-os/filmy/wersja_C.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-08T18:00:00+01:00",
+      "id_posta": "6b1403fb24addd1d949fdecb"
+    },
+    {
+      "plik": "planer-slubny/stories/03_budzet.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-09T08:30:00+01:00",
+      "id_posta": "6b1403fc1761efaf002eec8d"
     }
   ]
 }
