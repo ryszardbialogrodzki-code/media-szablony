@@ -97,6 +97,7 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-11 18:00 | YT | film | student-os/filmy/wersja_B.mp4 |
 | 2026-12-08 18:00 | IG | reels | student-os/filmy/wersja_C.mp4 |
 | 2026-12-09 08:30 | IG | story | planer-slubny/stories/03_budzet.png |
+| 2026-12-09 11:00 | IG | post | student-os/posty/02_srednia (6) |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.

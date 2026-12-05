@@ -291,6 +291,14 @@
       "typ": "story",
       "data": "2026-12-09T08:30:00+01:00",
       "id_posta": "6b1403fc1761efaf002eec8d"
+    },
+    {
+      "plik": "student-os/posty/02_srednia",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-09T11:00:00+01:00",
+      "id_posta": "6b1466ee8f3fff7d72805e2c",
+      "slajdy": 6
     }
   ]
 }
