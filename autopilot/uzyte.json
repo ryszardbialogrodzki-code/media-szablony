@@ -299,6 +299,27 @@
       "data": "2026-12-09T11:00:00+01:00",
       "id_posta": "6b1466ee8f3fff7d72805e2c",
       "slajdy": 6
+    },
+    {
+      "plik": "budzet-domowy/stories/06_cta.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-09T20:30:00+01:00",
+      "id_posta": "6b15b827b623788d98d19dd0"
+    },
+    {
+      "plik": "planer-2027/stories/01_hook.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-10T08:30:00+01:00",
+      "id_posta": "6b15b82853f3e69d92e52465"
+    },
+    {
+      "plik": "planer-slubny/filmy/wersja_C.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-10T12:30:00+01:00",
+      "id_posta": "6b15b8280b3f568c37d4e71f"
     }
   ]
 }
