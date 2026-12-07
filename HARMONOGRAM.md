@@ -101,6 +101,11 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-09 20:30 | IG | story | budzet-domowy/stories/06_cta.png |
 | 2026-12-10 08:30 | IG | story | planer-2027/stories/01_hook.png |
 | 2026-12-10 12:30 | IG | reels | planer-slubny/filmy/wersja_C.mp4 |
+| 2026-12-10 18:00 | IG | reels | budzet-domowy/filmy/wersja_B.mp4 |
+| 2026-12-10 20:30 | IG | story | second-brain/stories/02_funkcja.png |
+| 2026-12-11 08:30 | IG | story | premium/stories/04_przed_po.png |
+| 2026-12-14 18:00 | TikTok | film | budzet-domowy/filmy/wersja_A.mp4 |
+| 2026-12-14 18:00 | YT | film | planer-slubny/filmy/wersja_B.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.

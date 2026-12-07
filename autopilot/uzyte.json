@@ -320,6 +320,41 @@
       "typ": "reels",
       "data": "2026-12-10T12:30:00+01:00",
       "id_posta": "6b15b8280b3f568c37d4e71f"
+    },
+    {
+      "plik": "budzet-domowy/filmy/wersja_B.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-10T18:00:00+01:00",
+      "id_posta": "6b1711179b6489a2147c80ac"
+    },
+    {
+      "plik": "second-brain/stories/02_funkcja.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-10T20:30:00+01:00",
+      "id_posta": "6b171118ba6b7cd97f66f449"
+    },
+    {
+      "plik": "premium/stories/04_przed_po.png",
+      "kanal": "instagram",
+      "typ": "story",
+      "data": "2026-12-11T08:30:00+01:00",
+      "id_posta": "6b1711189a556b6460c234f8"
+    },
+    {
+      "plik": "budzet-domowy/filmy/wersja_A.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-14T18:00:00+01:00",
+      "id_posta": "6b171119ba6b7cd97f66f4b9"
+    },
+    {
+      "plik": "planer-slubny/filmy/wersja_B.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-14T18:00:00+01:00",
+      "id_posta": "6b17111a9a556b6460c23630"
     }
   ]
 }
