@@ -1,0 +1,30 @@
+# Krótkie pętle: 24 filmy
+
+| Plik w repo | Produkt | Moment | Typ hooka (POV/problem) | Hook | Utwór | BPM | Długość |
+|---|---|---|---|---|---|---|---|
+| planer-2027/filmy/krotki_01.mp4 | Planer 2027 | 1: odhaczenie 2 nawyków – seria i tydzień od razu | POV | POV: nawyk, który w końcu się trzyma | atlasaudio-trap-beat-590006 | 100 | 9,60 s |
+| planer-2027/filmy/krotki_02.mp4 | Planer 2027 | 2: odhaczenie 2 kroków celu – pasek 20 → 40 → 60% | POV | POV: widzisz, ile zostało do celu | spoot-soft-corporate-12038 | 120 | 8,00 s |
+| planer-2027/filmy/krotki_03.mp4 | Planer 2027 | 1: odhaczenie 2 nawyków – seria i tydzień od razu | problem | Twój nawyk też znika po tygodniu? | sub_clair-drift-phonk-607579 | 96 | 10,00 s |
+| planer-2027/filmy/krotki_04.mp4 | Planer 2027 | 2: odhaczenie 2 kroków celu – pasek 20 → 40 → 60% | problem | Cel zapisany. I co dalej? | 23117649-morning-funny-beat-7741 | 102,1 | 9,40 s |
+| budzet-domowy/filmy/krotki_01.mp4 | Budżet Domowy 2027 | 1: wpisany wydatek – „Możesz dziś wydać” spada od razu | POV | POV: wiesz, ile możesz dziś wydać | the_mountain-hiphop-hiphop-music-576572 | 95 | 10,10 s |
+| budzet-domowy/filmy/krotki_02.mp4 | Budżet Domowy 2027 | 2: 3 wydatki – limity kategorii zmieniają stan i kolor | POV | POV: limit ostrzega, zanim przesadzisz | kiravale-phonk-music-593661 | 133,8 | 8,97 s |
+| budzet-domowy/filmy/krotki_03.mp4 | Budżet Domowy 2027 | 1: wpisany wydatek – „Możesz dziś wydać” spada od razu | problem | Wypłata była. Gdzie są pieniądze? | atlasaudio-trap-beat-590006 | 100 | 9,60 s |
+| budzet-domowy/filmy/krotki_04.mp4 | Budżet Domowy 2027 | 2: 3 wydatki – limity kategorii zmieniają stan i kolor | problem | Połowa miesiąca, a na koncie pusto? | jonasblakewood-trap-beat-trap-beat-music-305506 | 180 | 10,67 s |
+| student-os/filmy/krotki_01.mp4 | Student OS | 1: wpisana ocena – średnia ważona 88 → 90,8 | POV | POV: znasz swoją średnią przed sesją | sub_clair-drift-phonk-607579 | 96 | 10,00 s |
+| student-os/filmy/krotki_02.mp4 | Student OS | 2: gotowość do egzaminu 30 → 80, pasek rośnie | POV | POV: sesja, a Ty wiesz, co umiesz | atlasaudio-corporate-ambient-625699 | 120 | 8,00 s |
+| student-os/filmy/krotki_03.mp4 | Student OS | 1: wpisana ocena – średnia ważona 88 → 90,8 | problem | Średnią liczysz na kalkulatorze? | 23117649-morning-funny-beat-7741 | 102,1 | 9,40 s |
+| student-os/filmy/krotki_04.mp4 | Student OS | 2: gotowość do egzaminu 30 → 80, pasek rośnie | problem | Sesja za tydzień. Co już umiesz? | kiravale-phonk-music-593661 | 133,9 | 7,17 s |
+| second-brain/filmy/krotki_01.mp4 | Second Brain | 1: odhaczenie 2 zadań – postęp projektu 40 → 60 → 80% | POV | POV: poniedziałek i wiesz, co robić | alexrockbeat-clean-background-591012 | 101 | 9,50 s |
+| second-brain/filmy/krotki_02.mp4 | Second Brain | 2: przeciągnięty projekt – status zmienia się sam | POV | POV: 5 projektów i pełna kontrola | jonasblakewood-trap-beat-trap-beat-music-305506 | 180 | 10,67 s |
+| second-brain/filmy/krotki_03.mp4 | Second Brain | 1: odhaczenie 2 zadań – postęp projektu 40 → 60 → 80% | problem | Ile zadań masz teraz w głowie? | solarflex-hiphop-beat-old-school-boom-bap-589004 | 150 | 9,60 s |
+| second-brain/filmy/krotki_04.mp4 | Second Brain | 2: przeciągnięty projekt – status zmienia się sam | problem | 5 projektów naraz. Na czym stoisz? | spoot-soft-corporate-12038 | 120 | 8,00 s |
+| premium/filmy/krotki_01.mp4 | Second Brain Premium | 1: wydatek „Buty do biegania” – budżet 47,58 → 197,58% | POV | POV: nowe buty, a budżet już wie | vaitsez-aggressive-trap-beat-607373 | 129,7 | 7,40 s |
+| premium/filmy/krotki_02.mp4 | Second Brain Premium | 2: odhaczenie 2 nawyków dnia, obok budżet, trening i cel | POV | POV: plan na dziś zrobiony | the_mountain-hiphop-hiphop-music-576572 | 95 | 10,10 s |
+| premium/filmy/krotki_03.mp4 | Second Brain Premium | 1: wydatek „Buty do biegania” – budżet 47,58 → 197,58% | problem | Stać Cię na te buty? | 23117649-morning-funny-beat-7741 | 102,1 | 9,40 s |
+| premium/filmy/krotki_04.mp4 | Second Brain Premium | 2: odhaczenie 2 nawyków dnia, obok budżet, trening i cel | problem | 5 apek na jedno życie? | atlasaudio-corporate-ambient-625699 | 120 | 8,00 s |
+| planer-slubny/filmy/krotki_01.mp4 | Planer Ślubny | 1: klik w nową datę ślubu – odliczanie i terminy przesuwają się | POV | POV: przesuwacie datę ślubu | alexrockbeat-clean-background-591012 | 101 | 9,50 s |
+| planer-slubny/filmy/krotki_02.mp4 | Planer Ślubny | 2: goście potwierdzają – licznik 18 → 19 → 20 | POV | POV: kolejny gość mówi „będę” | spoot-soft-corporate-12038 | 120 | 8,00 s |
+| planer-slubny/filmy/krotki_03.mp4 | Planer Ślubny | 1: klik w nową datę ślubu – odliczanie i terminy przesuwają się | problem | Nowa data ślubu i wszystko od nowa? | nastelbom-inspiring-piano-602520 | 80 | 9,00 s |
+| planer-slubny/filmy/krotki_04.mp4 | Planer Ślubny | 2: goście potwierdzają – licznik 18 → 19 → 20 | problem | Ilu gości już potwierdziło? | atlasaudio-corporate-ambient-625699 | 120 | 8,00 s |
+
+krotki_01 i krotki_03 pokazują moment 1, krotki_02 i krotki_04 moment 2, więc hook POV i hook problem można porównać na tym samym materiale. BPM to tempo w gotowym filmie (4 bity w takcie).
