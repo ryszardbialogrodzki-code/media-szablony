@@ -1,6 +1,6 @@
-Ostatnie uruchomienie autopilota: 2026-12-08 08:21:03 (czas polski)
+Ostatnie uruchomienie autopilota: 2026-12-08 08:31:14 (czas polski)
 Tryb: podgląd (dry-run), nic nie utworzono w Buffer
-Do zaplanowania: 0
+Do zaplanowania: 4
 Puste sloty: 13
 Zapytania do Buffer API: 2
 Wynik: OK
