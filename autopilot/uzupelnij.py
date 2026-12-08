@@ -47,6 +47,7 @@ TYPY_KANALU = {"instagram": ("story", "post", "reels"), "tiktok": ("film",), "yo
 NAZWA_KANALU = {"instagram": "Instagram", "tiktok": "TikTok", "youtube": "YouTube"}
 SKROT_KANALU = {"instagram": "IG", "tiktok": "TikTok", "youtube": "YT"}
 KOLEJNOSC_KANALOW = {"instagram": 0, "tiktok": 1, "youtube": 2}
+PIERWSZENSTWO_TYPU = {"film": 0, "reels": 0, "post": 1, "story": 2}
 DNI_SKROT = ["pon", "wt", "śr", "czw", "pt", "sob", "nd"]
 DNI_PREFIKSY = [("pon", 0), ("wt", 1), ("sr", 2), ("cz", 3), ("pi", 4), ("pt", 4),
                 ("so", 5), ("ni", 6), ("nd", 6)]
@@ -106,6 +107,8 @@ class Konfiguracja:
     produkty: list[Produkt]
     youtube: dict
     tydzien: list[WpisTygodnia]
+    priorytet_do: date | None = None
+    wagi: dict[str, int] = field(default_factory=dict)
 
     def produkt(self, folder: str) -> Produkt:
         for p in self.produkty:
@@ -157,6 +160,9 @@ def konfiguracja_z_danych(dane: dict) -> Konfiguracja:
             for w in wpisy:
                 tydzien.append(parsuj_wpis(nr, w))
         kanaly = {bez_ogonkow(k): v for k, v in dane["kanaly"].items()}
+        prio = dane.get("priorytet") or {}
+        priorytet_do = date.fromisoformat(prio["do"]) if prio.get("do") else None
+        wagi = {k: max(1, int(v)) for k, v in (prio.get("produkty") or {}).items()}
         repo_raw = dane["repo_raw"]
         if not repo_raw.endswith("/"):
             repo_raw += "/"
@@ -171,6 +177,8 @@ def konfiguracja_z_danych(dane: dict) -> Konfiguracja:
             produkty=produkty,
             youtube=dane.get("youtube", {}),
             tydzien=tydzien,
+            priorytet_do=priorytet_do,
+            wagi=wagi,
         )
     except KeyError as e:
         raise BladKonfiguracji(f"W harmonogram.json brakuje pola {e}") from e
@@ -516,16 +524,38 @@ def produkt_sciezki(sciezka: str, konf: Konfiguracja) -> str | None:
     return folder if any(p.folder == folder for p in konf.produkty) else None
 
 
-def kolejnosc_produktow(uzycia: list[Uzycie], kanal: str, typ: str, konf: Konfiguracja) -> list[str]:
-    """Rotacja: zaczynamy od produktu po tym, który był ostatnio na tym kanale i w tym typie."""
+OKNO_PRIORYTETU_DNI = 14
+
+
+def kolejnosc_produktow(uzycia: list[Uzycie], kanal: str, typ: str, konf: Konfiguracja,
+                        kiedy: datetime | None = None) -> list[str]:
+    """Rotacja: zaczynamy od produktu po tym, który był ostatnio na tym kanale i w tym typie.
+
+    W okresie priorytetu (harmonogram.json → "priorytet") produkty z wagą 2 dostają
+    dwa razy więcej terminów: wygrywa produkt z najmniejszą liczbą użyć z ostatnich
+    14 dni podzieloną przez wagę; przy remisie ten, który był najdawniej."""
     foldery = [p.folder for p in konf.produkty]
     ostatnie = [u for u in uzycia if u.kanal == kanal and u.typ == typ and u.kiedy
                 and produkt_sciezki(u.plik, konf)]
-    if not ostatnie:
+    if ostatnie:
+        ostatni = produkt_sciezki(max(ostatnie, key=lambda u: u.kiedy).plik, konf)
+        i = foldery.index(ostatni)
+        foldery = foldery[i + 1:] + foldery[:i + 1]
+    if not (kiedy and konf.wagi and konf.priorytet_do and kiedy.date() <= konf.priorytet_do):
         return foldery
-    ostatni = produkt_sciezki(max(ostatnie, key=lambda u: u.kiedy).plik, konf)
-    i = foldery.index(ostatni)
-    return foldery[i + 1:] + foldery[:i + 1]
+    od = kiedy - timedelta(days=OKNO_PRIORYTETU_DNI)
+    unikalne = {(u.plik, u.kiedy.date()) for u in ostatnie if od <= u.kiedy < kiedy}
+    licznik = {f: 0 for f in foldery}
+    for plik, _ in unikalne:
+        licznik[produkt_sciezki(plik, konf)] += 1
+    minimum = datetime(1970, 1, 1, tzinfo=timezone.utc)
+    ostatnio = {f: minimum for f in foldery}
+    for u in ostatnie:
+        if u.kiedy < kiedy:
+            f = produkt_sciezki(u.plik, konf)
+            ostatnio[f] = max(ostatnio[f], u.kiedy)
+    return sorted(foldery, key=lambda f: (licznik[f] / konf.wagi.get(f, 1), -konf.wagi.get(f, 1),
+                                         ostatnio[f], foldery.index(f)))
 
 
 def ma_tekst(m: Material, kanal: str) -> bool:
@@ -546,7 +576,7 @@ def wybierz_material(slot: Slot, biblioteka: list[Material], uzycia: list[Uzycie
                      konf: Konfiguracja, wykluczone: set[str] = frozenset()):
     rodzaj = RODZAJ_DLA_TYPU[slot.typ]
     blokujace = typy_blokujace(slot)
-    kolejnosc = kolejnosc_produktow(uzycia, slot.kanal, typ_uzycia(slot), konf)
+    kolejnosc = kolejnosc_produktow(uzycia, slot.kanal, typ_uzycia(slot), konf, slot.kiedy)
     kandydaci = {p: [m for m in biblioteka
                      if m.produkt == p and m.rodzaj == rodzaj and m.klucz not in wykluczone and ma_tekst(m, slot.kanal)]
                  for p in kolejnosc}
@@ -584,7 +614,8 @@ def zaplanuj(sloty: list[Slot], biblioteka: list[Material], uzycia: list[Uzycie]
     zajete = set(zajete)
     wolne = {k: konf.limit - w_kolejce.get(k, 0) for k in konf.kanaly}
     decyzje = []
-    for slot in sloty:
+    # Przy limicie postów na kanale pierwszeństwo mają filmy i reelsy, potem posty, na końcu stories.
+    for slot in sorted(sloty, key=lambda s: (PIERWSZENSTWO_TYPU.get(s.typ, 9), s.kiedy)):
         if slot.klucz in zajete:
             decyzje.append(Decyzja(slot, "zajety", powod="w Buffer jest już post o tej porze"))
             continue
@@ -599,6 +630,7 @@ def zaplanuj(sloty: list[Slot], biblioteka: list[Material], uzycia: list[Uzycie]
         wolne[slot.kanal] -= 1
         zajete.add(slot.klucz)
         uzycia.append(Uzycie(material.klucz, slot.kanal, typ_uzycia(slot), slot.kiedy, "plan"))
+    decyzje.sort(key=lambda d: (d.slot.kiedy, KOLEJNOSC_KANALOW[d.slot.kanal], d.slot.typ))
     return decyzje
 
 

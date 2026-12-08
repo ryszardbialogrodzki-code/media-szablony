@@ -39,7 +39,7 @@ def uzycie(plik, kanal, typ, kiedy):
 # --- konfiguracja i sloty -------------------------------------------------
 
 def test_harmonogram_ma_caly_tydzien(konf):
-    assert len(konf.tydzien) == 27
+    assert len(konf.tydzien) == 29
     assert konf.limit == 10 and konf.horyzont == 7
     assert [p.folder for p in konf.produkty][:3] == ["second-brain", "premium", "student-os"]
     assert all(p.link.startswith("https://www.naffy.io/") for p in konf.produkty)
@@ -49,7 +49,7 @@ def test_sloty_od_jutra_przez_7_dni(konf):
     sloty = u.wyznacz_sloty(konf, date(2026, 11, 23))  # poniedziałek
     assert sloty[0].kiedy.date() == date(2026, 11, 24)
     assert sloty[-1].kiedy.date() == date(2026, 11, 30)
-    assert len(sloty) == 27
+    assert len(sloty) == 29
     assert sloty == sorted(sloty, key=lambda s: s.kiedy)
 
 
@@ -315,3 +315,49 @@ def test_input_reels_i_post(konf):
     p = u.zbuduj_input(u.Decyzja(slot(1, 11, "instagram", "post"), "zaplanowany",
                                  mat("premium", "post", "01_x", ["a/1.png", "a/2.png"])), konf)
     assert len(p["assets"]) == 2 and p["metadata"]["instagram"]["type"] == "post"
+
+
+# --- pierwszeństwo i priorytet produktów ------------------------------------
+
+def test_tiktok_codziennie_story_raz_dziennie(konf):
+    sloty = u.wyznacz_sloty(konf, date(2026, 12, 13))
+    assert len([s for s in sloty if s.kanal == "tiktok"]) == 7
+    dni_story = [s.kiedy.date() for s in sloty if s.typ == "story"]
+    assert len(dni_story) == len(set(dni_story)) == 7
+
+
+def test_limit_najpierw_reels_potem_story(konf):
+    sloty = [slot(14, 8, "instagram", "story"), slot(14, 18, "instagram", "reels")]
+    bib = [mat("second-brain", "story", "01_hook"), mat("second-brain", "film", "wersja_A")]
+    decyzje = u.zaplanuj(sloty, bib, [], set(), {"instagram": 9, "tiktok": 0, "youtube": 0}, konf)
+    assert [d.slot.typ for d in decyzje] == ["story", "reels"]  # raport chronologicznie
+    assert decyzje[1].status == "zaplanowany" and decyzje[0].status == "pusty"
+
+
+def test_priorytet_produktow_w_okresie(konf):
+    konf.priorytet_do = date(2027, 1, 15)
+    konf.wagi = {"planer-2027": 2}
+    kiedy = datetime(2026, 12, 20, 18, 0, tzinfo=WAW)
+    uz = [uzycie("planer-2027/filmy/krotki_01.mp4", "tiktok", "film", kiedy - timedelta(days=1)),
+          uzycie("second-brain/filmy/krotki_01.mp4", "tiktok", "film", kiedy - timedelta(days=2))]
+    kol = u.kolejnosc_produktow(uz, "tiktok", "film", konf, kiedy)
+    # planer-2027: 1 użycie / waga 2 = 0,5 – przed second-brain (1), za produktami bez użyć
+    assert kol.index("planer-2027") < kol.index("second-brain")
+    assert kol[-1] == "second-brain"
+    # po okresie zwykła rotacja: zaczyna od produktu po ostatnim (planer-2027 → second-brain)
+    po = u.kolejnosc_produktow(uz, "tiktok", "film", konf, datetime(2027, 1, 20, 18, 0, tzinfo=WAW))
+    assert po[0] == "second-brain"
+
+
+def test_priorytet_daje_dwa_razy_wiecej(konf):
+    konf.priorytet_do = date(2027, 1, 15)
+    konf.wagi = {"planer-2027": 2, "budzet-domowy": 2}
+    foldery = [p.folder for p in konf.produkty]
+    bib = [mat(f, "film", f"krotki_{i:02d}") for f in foldery for i in range(1, 9)]
+    sloty = [u.Slot(datetime(2026, 12, 9, 18, 0, tzinfo=WAW) + timedelta(days=d), "tiktok", "film")
+             for d in range(24)]
+    decyzje = u.zaplanuj(sloty, bib, [], set(), {"instagram": 0, "tiktok": -100, "youtube": 0}, konf)
+    ile = {f: sum(1 for d in decyzje if d.material and d.material.produkt == f) for f in foldery}
+    zwykle = [ile[f] for f in foldery if f not in ("planer-2027", "budzet-domowy")]
+    assert min(ile["planer-2027"], ile["budzet-domowy"]) >= 1.5 * max(zwykle)
+    assert {decyzje[0].material.produkt, decyzje[1].material.produkt} == {"planer-2027", "budzet-domowy"}

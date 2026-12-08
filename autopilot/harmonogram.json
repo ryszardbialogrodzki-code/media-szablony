@@ -49,6 +49,14 @@
       "cena": ""
     }
   ],
+  "priorytet": {
+    "_opis": "Do tej daty (włącznie) te produkty dostają więcej terminów: waga 2 = dwa razy częściej niż reszta. Po tej dacie wszystkie produkty idą po równo.",
+    "do": "2027-01-15",
+    "produkty": {
+      "planer-2027": 2,
+      "budzet-domowy": 2
+    }
+  },
   "youtube": {
     "kategoria": "26",
     "prywatnosc": "public",
@@ -64,20 +72,20 @@
     ],
     "wtorek": [
       "08:30 instagram story",
-      "18:00 instagram reels"
+      "18:00 instagram reels",
+      "18:00 tiktok film"
     ],
     "sroda": [
       "08:30 instagram story",
       "11:00 instagram post",
       "18:00 tiktok film",
-      "18:00 youtube film",
-      "20:30 instagram story"
+      "18:00 youtube film"
     ],
     "czwartek": [
       "08:30 instagram story",
       "12:30 instagram reels",
       "18:00 instagram reels",
-      "20:30 instagram story"
+      "18:00 tiktok film"
     ],
     "piatek": [
       "08:30 instagram story",
@@ -89,11 +97,13 @@
     "sobota": [
       "10:00 instagram story",
       "12:30 instagram reels",
+      "18:00 tiktok film",
       "19:00 instagram reels"
     ],
     "niedziela": [
       "10:00 instagram story",
       "11:00 instagram post",
+      "18:00 tiktok film",
       "19:00 instagram reels"
     ]
   }

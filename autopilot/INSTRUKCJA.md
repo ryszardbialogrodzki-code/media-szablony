@@ -18,6 +18,10 @@ Zasady, których pilnuje:
 - Stories najpierw idą nowe. Kiedy wszystkie już były, wraca to, które było najdawniej
   (najwcześniej 14 dni po ostatniej publikacji). Każde story ma naklejkę z linkiem do sklepu naffy.
 - Produkty idą po kolei: Second Brain → Premium → Student OS → … (produkt bez materiału jest pomijany).
+- Kiedy kolejka kanału jest prawie pełna, pierwszeństwo mają filmy i reelsy, potem posty, na końcu stories.
+- W okresie priorytetu (`"priorytet"` w `harmonogram.json`) wybrane produkty dostają więcej terminów:
+  waga 2 = dwa razy częściej niż reszta. Po dacie `"do"` wszystkie produkty znów idą po równo.
+  Teraz: Planer 2027 i Budżet Domowy 2027 do 15.01.2027.
 - Nigdy nie usuwa ani nie zmienia postów, które już są w Buffer.
 
 ---
