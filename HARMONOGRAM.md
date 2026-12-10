@@ -117,6 +117,11 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-14 18:00 | IG | reels | budzet-domowy/filmy/krotki_02.mp4 |
 | 2026-12-16 18:00 | TikTok | film | budzet-domowy/filmy/krotki_02.mp4 |
 | 2026-12-16 18:00 | YT | film | budzet-domowy/filmy/krotki_01.mp4 |
+| 2026-12-11 11:00 | IG | post | planer-2027/posty/01_rok_w_jednym_miejscu (8) |
+| 2026-12-15 18:00 | IG | reels | planer-2027/filmy/krotki_04.mp4 |
+| 2026-12-17 12:30 | IG | reels | budzet-domowy/filmy/krotki_03.mp4 |
+| 2026-12-17 18:00 | IG | reels | second-brain/filmy/krotki_01.mp4 |
+| 2026-12-17 18:00 | TikTok | film | second-brain/filmy/krotki_01.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.

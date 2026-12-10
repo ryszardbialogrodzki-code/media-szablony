@@ -432,6 +432,42 @@
       "typ": "film",
       "data": "2026-12-16T18:00:00+01:00",
       "id_posta": "6b19afeba7edc30928bfe54a"
+    },
+    {
+      "plik": "planer-2027/posty/01_rok_w_jednym_miejscu",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-11T11:00:00+01:00",
+      "id_posta": "6b1b05814095f34b45952612",
+      "slajdy": 8
+    },
+    {
+      "plik": "planer-2027/filmy/krotki_04.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-15T18:00:00+01:00",
+      "id_posta": "6b1b0581affe20aa213d03ba"
+    },
+    {
+      "plik": "budzet-domowy/filmy/krotki_03.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-17T12:30:00+01:00",
+      "id_posta": "6b1b0582625585b8a1cb9efa"
+    },
+    {
+      "plik": "second-brain/filmy/krotki_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-17T18:00:00+01:00",
+      "id_posta": "6b1b0582625585b8a1cb9efc"
+    },
+    {
+      "plik": "second-brain/filmy/krotki_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-17T18:00:00+01:00",
+      "id_posta": "6b1b0583625585b8a1cb9efd"
     }
   ]
 }
