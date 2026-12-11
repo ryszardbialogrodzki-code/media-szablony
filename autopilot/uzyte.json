@@ -468,6 +468,43 @@
       "typ": "film",
       "data": "2026-12-17T18:00:00+01:00",
       "id_posta": "6b1b0583625585b8a1cb9efd"
+    },
+    {
+      "plik": "budzet-domowy/posty/02_budzet_zerowy",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-13T11:00:00+01:00",
+      "id_posta": "6b1c5662a005c256b60dc3d0",
+      "slajdy": 8
+    },
+    {
+      "plik": "planer-2027/posty/02_cel_w_4_krokach",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-14T11:00:00+01:00",
+      "id_posta": "6b1c5663f0acc85baddef6b6",
+      "slajdy": 7
+    },
+    {
+      "plik": "premium/filmy/krotki_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-18T18:00:00+01:00",
+      "id_posta": "6b1c5666b64bd9c0f1e38fe2"
+    },
+    {
+      "plik": "premium/filmy/krotki_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-18T18:00:00+01:00",
+      "id_posta": "6b1c5667a005c256b60dc723"
+    },
+    {
+      "plik": "planer-2027/filmy/krotki_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-18T18:00:00+01:00",
+      "id_posta": "6b1c5669b64bd9c0f1e3904f"
     }
   ]
 }
