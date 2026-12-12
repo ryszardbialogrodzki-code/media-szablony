@@ -344,9 +344,9 @@ def test_priorytet_produktow_w_okresie(konf):
     # planer-2027: 1 użycie / waga 2 = 0,5 – przed second-brain (1), za produktami bez użyć
     assert kol.index("planer-2027") < kol.index("second-brain")
     assert kol[-1] == "second-brain"
-    # po okresie zwykła rotacja: zaczyna od produktu po ostatnim (planer-2027 → second-brain)
+    # po okresie zwykła rotacja: zaczyna od produktu po ostatnim (planer-2027 → firma-jdg)
     po = u.kolejnosc_produktow(uz, "tiktok", "film", konf, datetime(2027, 1, 20, 18, 0, tzinfo=WAW))
-    assert po[0] == "second-brain"
+    assert po[0] == "firma-jdg" and po[-1] == "planer-2027"
 
 
 def test_priorytet_daje_dwa_razy_wiecej(konf):

@@ -12,6 +12,7 @@ Linki naffy:
 - Planer Ślubny: https://www.naffy.io/szablony-notion/planer-slubny-szablon-notion-ktory-liczy-za-was-vzf
 - Budżet Domowy 2027: https://www.naffy.io/szablony-notion/budzet-domowy-2027-szablon-notion-ktory-liczy-za-ciebie-bfn
 - Planer 2027: https://www.naffy.io/szablony-notion/planer-2027-szablon-notion-w-ktorym-postep-liczy-sie-sam-wvt
+- Firma JDG 2027: https://www.naffy.io/szablony-notion/firma-jdg-2027-szablon-notion-ktory-pokazuje-ile-zostaje-ci-na-reke-dij
 
 ## Źródła materiałów na komputerze (sprawdzaj wszystkie przy każdym uzupełnianiu)
 - C:\Users\Asus\Desktop\film-second-brain\output\ — filmy Second Brain (już w repo), opis.txt
@@ -21,6 +22,7 @@ Linki naffy:
 - C:\Users\Asus\Desktop\grafiki-student-os\film\output\ — filmy Student OS: wersja_A–D.mp4, okladka_A–D.png, opis.txt (w przygotowaniu)
 - C:\Users\Asus\Desktop\grafiki-student-os\posty\ — posty Student OS (1080x1350) + opisy.txt (w przygotowaniu)
 - C:\Users\Asus\Desktop\planer_2027\do_repo\planer-2027\ — Planer 2027: 4 filmy, 6 postów, 6 stories, grafiki naffy (w repo, w harmonogramie)
+- C:\Users\Asus\Desktop\firma_jdg\do_repo\firma-jdg\ — Firma JDG 2027: 4 krótkie filmy, 6 postów, 6 stories, grafiki naffy (w harmonogramie; autopilot zacznie publikować, gdy folder firma-jdg/ trafi do repo)
 Pomijaj pliki *_bez_muzyki.mp4, storyboard_*.png i podglad.png. Okładki filmów (1080x1920) nadają się na stories.
 Folder w repo dla produktu: second-brain/, premium/, student-os/.
 
