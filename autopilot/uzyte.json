@@ -505,6 +505,27 @@
       "typ": "film",
       "data": "2026-12-18T18:00:00+01:00",
       "id_posta": "6b1c5669b64bd9c0f1e3904f"
+    },
+    {
+      "plik": "student-os/filmy/krotki_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-19T12:30:00+01:00",
+      "id_posta": "6b1da617e4127730e17dd68c"
+    },
+    {
+      "plik": "student-os/filmy/krotki_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-19T18:00:00+01:00",
+      "id_posta": "6b1da618669944ad5ff26a45"
+    },
+    {
+      "plik": "planer-slubny/filmy/krotki_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-19T19:00:00+01:00",
+      "id_posta": "6b1da618669944ad5ff26a47"
     }
   ]
 }
