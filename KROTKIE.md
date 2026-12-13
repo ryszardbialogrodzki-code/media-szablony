@@ -1,4 +1,4 @@
-# Krótkie pętle: 24 filmy
+# Krótkie pętle: 28 filmów
 
 | Plik w repo | Produkt | Moment | Typ hooka (POV/problem) | Hook | Utwór | BPM | Długość |
 |---|---|---|---|---|---|---|---|
@@ -26,5 +26,9 @@
 | planer-slubny/filmy/krotki_02.mp4 | Planer Ślubny | 2: goście potwierdzają – licznik 18 → 19 → 20 | POV | POV: kolejny gość mówi „będę” | spoot-soft-corporate-12038 | 120 | 8,00 s |
 | planer-slubny/filmy/krotki_03.mp4 | Planer Ślubny | 1: klik w nową datę ślubu – odliczanie i terminy przesuwają się | problem | Nowa data ślubu i wszystko od nowa? | nastelbom-inspiring-piano-602520 | 80 | 9,00 s |
 | planer-slubny/filmy/krotki_04.mp4 | Planer Ślubny | 2: goście potwierdzają – licznik 18 → 19 → 20 | problem | Ilu gości już potwierdziło? | atlasaudio-corporate-ambient-625699 | 120 | 8,00 s |
+| firma-jdg/filmy/krotki_01.mp4 | Firma JDG 2027 | 1: 2 faktury „Zapłacona” – „po terminie” znika, do zapłaty 14 268 → 11 316 → 3 936 zł | POV | POV: widzisz, kto Ci jeszcze nie zapłacił | kulakovka-funky-groove-291463 | 99 | 9,70 s |
+| firma-jdg/filmy/krotki_02.mp4 | Firma JDG 2027 | 2: odliczenie VAT przy paliwie – koszt 334,50 → 300,00 → 369,00 zł | POV | POV: wiesz, ile kosztuje Cię paliwo | bombinsound-vlog-hip-hop-version-2-beat-566618 | 94 | 10,20 s |
+| firma-jdg/filmy/krotki_03.mp4 | Firma JDG 2027 | 1: 2 faktury „Zapłacona” – „po terminie” znika, do zapłaty 14 268 → 11 316 → 3 936 zł | problem | Który klient jeszcze Ci nie zapłacił? | pumpupthemind-hip-hop-beat-hip-hop-beats-631168 | 95,1 | 10,10 s |
+| firma-jdg/filmy/krotki_04.mp4 | Firma JDG 2027 | 2: odliczenie VAT przy paliwie – koszt 334,50 → 300,00 → 369,00 zł | problem | Paliwo na firmę. Ile Cię kosztuje? | aurec-minimal-house-612631 | 125,3 | 7,67 s |
 
 krotki_01 i krotki_03 pokazują moment 1, krotki_02 i krotki_04 moment 2, więc hook POV i hook problem można porównać na tym samym materiale. BPM to tempo w gotowym filmie (4 bity w takcie).
