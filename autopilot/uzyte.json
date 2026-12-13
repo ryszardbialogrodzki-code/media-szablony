@@ -526,6 +526,28 @@
       "typ": "reels",
       "data": "2026-12-19T19:00:00+01:00",
       "id_posta": "6b1da618669944ad5ff26a47"
+    },
+    {
+      "plik": "firma-jdg/posty/01_ile_zostaje_na_reke",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-16T11:00:00+01:00",
+      "id_posta": "6b1ef783bee0e9daaefe68bf",
+      "slajdy": 7
+    },
+    {
+      "plik": "firma-jdg/filmy/krotki_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-20T18:00:00+01:00",
+      "id_posta": "6b1ef783cc218f1d97c59b6c"
+    },
+    {
+      "plik": "firma-jdg/filmy/krotki_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-20T19:00:00+01:00",
+      "id_posta": "6b1ef784576400542899929b"
     }
   ]
 }
