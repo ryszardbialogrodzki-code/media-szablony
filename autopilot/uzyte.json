@@ -548,6 +548,35 @@
       "typ": "reels",
       "data": "2026-12-20T19:00:00+01:00",
       "id_posta": "6b1ef784576400542899929b"
+    },
+    {
+      "plik": "second-brain/posty/04_przed_po",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-18T11:00:00+01:00",
+      "id_posta": "6b204a1e4447214db10ad11b",
+      "slajdy": 1
+    },
+    {
+      "plik": "second-brain/filmy/krotki_02.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-21T18:00:00+01:00",
+      "id_posta": "6b204a1feccdeff2f714f3a2"
+    },
+    {
+      "plik": "planer-slubny/filmy/krotki_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-21T18:00:00+01:00",
+      "id_posta": "6b204a204447214db10ad3d0"
+    },
+    {
+      "plik": "firma-jdg/filmy/krotki_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-21T18:00:00+01:00",
+      "id_posta": "6b204a20c48b29bc066e9332"
     }
   ]
 }
