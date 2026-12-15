@@ -1,6 +1,6 @@
-Ostatnie uruchomienie autopilota: 2026-12-14 20:57:16 (czas polski)
+Ostatnie uruchomienie autopilota: 2026-12-15 20:58:46 (czas polski)
 Tryb: prawdziwy
-Zaplanowano: 4
+Zaplanowano: 2
 Puste sloty: 9
-Zapytania do Buffer API: 6
+Zapytania do Buffer API: 4
 Wynik: OK
