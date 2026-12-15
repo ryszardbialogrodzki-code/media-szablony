@@ -13,6 +13,7 @@ Linki naffy:
 - Budżet Domowy 2027: https://www.naffy.io/szablony-notion/budzet-domowy-2027-szablon-notion-ktory-liczy-za-ciebie-bfn
 - Planer 2027: https://www.naffy.io/szablony-notion/planer-2027-szablon-notion-w-ktorym-postep-liczy-sie-sam-wvt
 - Firma JDG 2027: https://www.naffy.io/szablony-notion/firma-jdg-2027-szablon-notion-ktory-pokazuje-ile-zostaje-ci-na-reke-dij
+- Tracker nawyków 2027: https://www.naffy.io/szablony-notion/tracker-nawykow-2027-szablon-notion-ktory-liczy-serie-za-ciebie-fbi
 
 ## Źródła materiałów na komputerze (sprawdzaj wszystkie przy każdym uzupełnianiu)
 - C:\Users\Asus\Desktop\film-second-brain\output\ — filmy Second Brain (już w repo), opis.txt

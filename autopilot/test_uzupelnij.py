@@ -355,7 +355,7 @@ def test_priorytet_daje_dwa_razy_wiecej(konf):
     foldery = [p.folder for p in konf.produkty]
     bib = [mat(f, "film", f"krotki_{i:02d}") for f in foldery for i in range(1, 9)]
     sloty = [u.Slot(datetime(2026, 12, 9, 18, 0, tzinfo=WAW) + timedelta(days=d), "tiktok", "film")
-             for d in range(24)]
+             for d in range(40)]
     decyzje = u.zaplanuj(sloty, bib, [], set(), {"instagram": 0, "tiktok": -100, "youtube": 0}, konf)
     ile = {f: sum(1 for d in decyzje if d.material and d.material.produkt == f) for f in foldery}
     zwykle = [ile[f] for f in foldery if f not in ("planer-2027", "budzet-domowy")]
