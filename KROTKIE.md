@@ -1,4 +1,4 @@
-# Krótkie pętle: 28 filmów
+# Krótkie pętle: 32 filmy
 
 | Plik w repo | Produkt | Moment | Typ hooka (POV/problem) | Hook | Utwór | BPM | Długość |
 |---|---|---|---|---|---|---|---|
@@ -30,5 +30,9 @@
 | firma-jdg/filmy/krotki_02.mp4 | Firma JDG 2027 | 2: odliczenie VAT przy paliwie – koszt 334,50 → 300,00 → 369,00 zł | POV | POV: wiesz, ile kosztuje Cię paliwo | bombinsound-vlog-hip-hop-version-2-beat-566618 | 94 | 10,20 s |
 | firma-jdg/filmy/krotki_03.mp4 | Firma JDG 2027 | 1: 2 faktury „Zapłacona” – „po terminie” znika, do zapłaty 14 268 → 11 316 → 3 936 zł | problem | Który klient jeszcze Ci nie zapłacił? | pumpupthemind-hip-hop-beat-hip-hop-beats-631168 | 95,1 | 10,10 s |
 | firma-jdg/filmy/krotki_04.mp4 | Firma JDG 2027 | 2: odliczenie VAT przy paliwie – koszt 334,50 → 300,00 → 369,00 zł | problem | Paliwo na firmę. Ile Cię kosztuje? | aurec-minimal-house-612631 | 125,3 | 7,67 s |
+| tracker-nawykow/filmy/krotki_01.mp4 | Tracker nawyków 2027 | 1: odhaczanie 3 nawyków – karta „Dziś: 2 z 5” → 3 → 4 → zielone „Wszystkie nawyki na dziś zrobione: 5/5” (02_odhaczam) | POV | POV: odhaczasz ostatni nawyk dnia | bombinsound-retro-funky-groove-lightwight-funk-622862 | 122,0 | 7,87 s |
+| tracker-nawykow/filmy/krotki_02.mp4 | Tracker nawyków 2027 | 2: serie rosną – Czytanie „8 dni z rzędu” → „9 dni z rzędu”, tydzień 6/7 → 7/7; Trening 3 → 4, Bez telefonu 1 → 2 (tabela „Nawyki” z 02_odhaczam) | POV | POV: seria, której nie chcesz przerwać | nest-beatzofficial-electric-love-i-pop-dance-307825 | 115,0 | 8,33 s |
+| tracker-nawykow/filmy/krotki_03.mp4 | Tracker nawyków 2027 | 1: odhaczanie 3 nawyków – karta „Dziś: 2 z 5” → 3 → 4 → zielone „Wszystkie nawyki na dziś zrobione: 5/5” (02_odhaczam) | problem | Ile nawyków masz dziś odhaczonych? | nest-beatzofficial-glow-tonight-i-pop-dance-307826 | 100,0 | 9,60 s |
+| tracker-nawykow/filmy/krotki_04.mp4 | Tracker nawyków 2027 | 2: serie rosną – Czytanie „8 dni z rzędu” → „9 dni z rzędu”, tydzień 6/7 → 7/7; Trening 3 → 4, Bez telefonu 1 → 2 (tabela „Nawyki” z 02_odhaczam) | problem | Twoje postanowienie znika po tygodniu? | zephiramusic-lofi-house-611107 | 120,0 | 8,00 s |
 
 krotki_01 i krotki_03 pokazują moment 1, krotki_02 i krotki_04 moment 2, więc hook POV i hook problem można porównać na tym samym materiale. BPM to tempo w gotowym filmie (4 bity w takcie).
