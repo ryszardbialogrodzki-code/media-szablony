@@ -591,6 +591,28 @@
       "typ": "film",
       "data": "2026-12-22T18:00:00+01:00",
       "id_posta": "6b219bf95356aafa371eee5a"
+    },
+    {
+      "plik": "tracker-nawykow/posty/01_nowy_start",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-20T11:00:00+01:00",
+      "id_posta": "6b22e3d573b7df8d089407ce",
+      "slajdy": 7
+    },
+    {
+      "plik": "second-brain/filmy/krotki_02.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-23T18:00:00+01:00",
+      "id_posta": "6b22e3d56cc3958aef052a2c"
+    },
+    {
+      "plik": "tracker-nawykow/filmy/krotki_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-23T18:00:00+01:00",
+      "id_posta": "6b22e3d55ee1b74468d2670d"
     }
   ]
 }
