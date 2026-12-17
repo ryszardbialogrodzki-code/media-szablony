@@ -36,3 +36,24 @@
 | tracker-nawykow/filmy/krotki_04.mp4 | Tracker nawyków 2027 | 2: serie rosną – Czytanie „8 dni z rzędu” → „9 dni z rzędu”, tydzień 6/7 → 7/7; Trening 3 → 4, Bez telefonu 1 → 2 (tabela „Nawyki” z 02_odhaczam) | problem | Twoje postanowienie znika po tygodniu? | zephiramusic-lofi-house-611107 | 120,0 | 8,00 s |
 
 krotki_01 i krotki_03 pokazują moment 1, krotki_02 i krotki_04 moment 2, więc hook POV i hook problem można porównać na tym samym materiale. BPM to tempo w gotowym filmie (4 bity w takcie).
+
+## Seria v2 (start ≤ 0,3 s, 6–8 s, tylko POV) – od 17.12.2026
+
+| Plik w repo | Produkt | Moment | Wariant (A/B) | Hook | Utwór | Start utworu | BPM | Długość |
+|---|---|---|---|---|---|---|---|---|
+| planer-2027/filmy/krotki_05.mp4 | Planer 2027 | 2 odhaczone kroki celu – pasek 20 → 40 → 60% | A | POV: dwa kliki bliżej celu | prettyjohn1-future-bass-523169 | 40,63 s | 150,0 | 6,40 s |
+| planer-2027/filmy/krotki_06.mp4 | Planer 2027 | 2 odhaczone kroki celu – pasek 20 → 40 → 60% | B | POV: Twój cel wreszcie rusza | viacheslavstarostin-future-bass-future-bass-music-630819 | 58,34 s | 139,8 | 6,87 s |
+| budzet-domowy/filmy/krotki_05.mp4 | Budżet Domowy 2027 | 3 wydatki – limit zielony 138 zł → pomarańczowy 59 zł, 183 → 33 zł, czerwony 126 → 306 zł | A | POV: limit znika w oczach | solarflex-hiphop-beat-old-school-boom-bap-589004 | 46,03 s | 150,0 | 6,40 s |
+| budzet-domowy/filmy/krotki_06.mp4 | Budżet Domowy 2027 | 3 wydatki – limit zielony 138 zł → pomarańczowy 59 zł, 183 → 33 zł, czerwony 126 → 306 zł | B | POV: pizza zjadła Twój limit | alex-morgan-heavy-dubstep-bass-drop-edm-530942 | 125,18 s | 139,8 | 6,87 s |
+| student-os/filmy/krotki_05.mp4 | Student OS | gotowość do egzaminu 30 → 80, pasek rośnie; egzamin pisany 10 | A | POV: sesja już Ci niestraszna | prettyjohn1-future-bass-523169 | 79,03 s | 150,0 | 6,40 s |
+| student-os/filmy/krotki_06.mp4 | Student OS | gotowość do egzaminu 30 → 80, pasek rośnie; egzamin pisany 10 | B | POV: powtórka się opłaciła | echoes_of_lumen-dark-trap-beat-atmosphere-583431 | 58,71 s | 134,0 | 7,17 s |
+| second-brain/filmy/krotki_05.mp4 | Second Brain | 2 odhaczone zadania – postęp projektu 40 → 60 → 80% | A | POV: klikasz, projekt rusza | viacheslavstarostin-future-bass-future-bass-music-630819 | 85,76 s | 139,8 | 6,87 s |
+| second-brain/filmy/krotki_06.mp4 | Second Brain | 2 odhaczone zadania – postęp projektu 40 → 60 → 80% | B | POV: projekt prawie gotowy | alex-morgan-heavy-dubstep-bass-drop-edm-530942 | 42,89 s | 139,8 | 6,87 s |
+| premium/filmy/krotki_05.mp4 | Second Brain Premium | wydatek „Buty do biegania” – budżet 47.58% → 197.58%, PLN 237.90 → 987.90 | A | POV: limit? Jaki limit? | kiravale-phonk-music-593661 | 33,85 s | 134,0 | 7,17 s |
+| premium/filmy/krotki_06.mp4 | Second Brain Premium | wydatek „Buty do biegania” – budżet 47.58% → 197.58%, PLN 237.90 → 987.90 | B | POV: jedne buty za dużo | solarflex-hiphop-beat-old-school-boom-bap-589004 | 71,63 s | 150,0 | 6,40 s |
+| planer-slubny/filmy/krotki_05.mp4 | Planer Ślubny | 2 gości potwierdza – licznik 18 → 19 → 20 | A | POV: goście mówią „tak” | djartmusic-shared-prayers-292709 | 107,69 s | 139,8 | 6,87 s |
+| planer-slubny/filmy/krotki_06.mp4 | Planer Ślubny | 2 gości potwierdza – licznik 18 → 19 → 20 | B | POV: goście sami się liczą | djartmusic-a-valentinex27s-kiss-290983 | 69,95 s | 80,0 | 6,00 s |
+| firma-jdg/filmy/krotki_05.mp4 | Firma JDG 2027 | 2 faktury „Zapłacona” – klienci mają zapłacić 14 268 → 11 316 → 3 936 zł, „po terminie” znika | A | POV: klienci wreszcie płacą | bombinsound-retro-funky-groove-lightwight-funk-622862 | 54,12 s | 122,0 | 7,87 s |
+| firma-jdg/filmy/krotki_06.mp4 | Firma JDG 2027 | 2 faktury „Zapłacona” – klienci mają zapłacić 14 268 → 11 316 → 3 936 zł, „po terminie” znika | B | POV: nikt już nie zalega | atlasaudio-trap-beat-590006 | 22,83 s | 100,0 | 7,20 s |
+| tracker-nawykow/filmy/krotki_05.mp4 | Tracker nawyków 2027 | 3 odhaczone nawyki – „2 z 5” → 3 → 4 → zielone 5/5 | A | POV: dziś pięć na pięć | nest-beatzofficial-royalty-free-fire-on-the-dancefloor-i-pop-dance-322513 | 34,79 s | 120,0 | 8,00 s |
+| tracker-nawykow/filmy/krotki_06.mp4 | Tracker nawyków 2027 | 3 odhaczone nawyki – „2 z 5” → 3 → 4 → zielone 5/5 | B | POV: wszystko na dziś odhaczone | nest-beatzofficial-royalty-free-city-euphoria-i-pop-dance-322506 | 43,46 s | 104,9 | 6,87 s |
