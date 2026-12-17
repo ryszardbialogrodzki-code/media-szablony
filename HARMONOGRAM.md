@@ -145,6 +145,9 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-20 11:00 | IG | post | tracker-nawykow/posty/01_nowy_start (7) |
 | 2026-12-23 18:00 | TikTok | film | second-brain/filmy/krotki_02.mp4 |
 | 2026-12-23 18:00 | YT | film | tracker-nawykow/filmy/krotki_01.mp4 |
+| 2026-12-24 12:30 | IG | reels | premium/filmy/krotki_02.mp4 |
+| 2026-12-24 18:00 | IG | reels | student-os/filmy/krotki_02.mp4 |
+| 2026-12-24 18:00 | TikTok | film | premium/filmy/krotki_02.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
