@@ -69,6 +69,15 @@
       "budzet-domowy": 2
     }
   },
+  "sezony": [
+    {
+      "_opis": "Materiały z nazwą zaczynającą się od prefiksu (np. nowyrok_01.mp4) idą tylko w tych dniach (włącznie) i mają wtedy pierwszeństwo. Poza tym okresem autopilot ich nie używa.",
+      "nazwa": "Nowy Rok 2027",
+      "prefiks": "nowyrok_",
+      "od": "2026-12-26",
+      "do": "2027-01-06"
+    }
+  ],
   "youtube": {
     "kategoria": "26",
     "prywatnosc": "public",

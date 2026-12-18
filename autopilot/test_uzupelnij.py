@@ -361,3 +361,45 @@ def test_priorytet_daje_dwa_razy_wiecej(konf):
     zwykle = [ile[f] for f in foldery if f not in ("planer-2027", "budzet-domowy")]
     assert min(ile["planer-2027"], ile["budzet-domowy"]) >= 1.5 * max(zwykle)
     assert {decyzje[0].material.produkt, decyzje[1].material.produkt} == {"planer-2027", "budzet-domowy"}
+
+
+# --- sezony (np. Nowy Rok) ------------------------------------------------
+
+def test_sezon_wczytany_z_harmonogramu(konf):
+    sz = konf.sezony[0]
+    assert sz.prefiks == "nowyrok_"
+    assert sz.od == date(2026, 12, 26) and sz.do == date(2027, 1, 6)
+
+
+def test_sezonowy_film_nie_idzie_przed_sezonem(konf):
+    bib = [mat("tracker-nawykow", "film", "nowyrok_01"), mat("second-brain", "film", "krotki_01")]
+    m, _, _ = u.wybierz_material(slot(25, 18, "tiktok", "film"), bib, [], konf)
+    assert m.nazwa == "krotki_01.mp4"
+
+
+def test_sezonowy_film_ma_pierwszenstwo_w_sezonie(konf):
+    bib = [mat("second-brain", "film", "krotki_01"), mat("tracker-nawykow", "film", "nowyrok_01")]
+    m, _, _ = u.wybierz_material(slot(26, 18, "tiktok", "film"), bib, [], konf)
+    assert m.nazwa == "nowyrok_01.mp4"
+
+
+def test_sezonowy_film_nie_idzie_po_sezonie(konf):
+    bib = [mat("tracker-nawykow", "film", "nowyrok_01")]
+    s = u.Slot(datetime(2027, 1, 7, 18, 0, tzinfo=WAW), "tiktok", "film")
+    m, _, powod = u.wybierz_material(s, bib, [], konf)
+    assert m is None and powod
+
+
+def test_po_wyczerpaniu_sezonu_wraca_zwykla_biblioteka(konf):
+    bib = [mat("tracker-nawykow", "film", "nowyrok_01"), mat("second-brain", "film", "krotki_01")]
+    uz = [uzycie("tracker-nawykow/filmy/nowyrok_01.mp4", "tiktok", "film", datetime(2026, 12, 26, 18, tzinfo=WAW))]
+    m, _, _ = u.wybierz_material(slot(27, 18, "tiktok", "film"), bib, uz, konf)
+    assert m.nazwa == "krotki_01.mp4"
+
+
+def test_zly_sezon_to_czytelny_blad(konf):
+    import json
+    dane = json.loads(u.PLIK_HARMONOGRAMU.read_text(encoding="utf-8-sig"))
+    dane["sezony"] = [{"nazwa": "X", "prefiks": "x_", "od": "2027-01-06", "do": "2026-12-26"}]
+    with pytest.raises(u.BladKonfiguracji):
+        u.konfiguracja_z_danych(dane)

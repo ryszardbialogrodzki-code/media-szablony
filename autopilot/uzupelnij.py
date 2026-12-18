@@ -96,6 +96,22 @@ class WpisTygodnia:
 
 
 @dataclass
+class Sezon:
+    """Materiały z nazwą zaczynającą się od `prefiks` idą tylko od `od` do `do` (włącznie)
+    i w tym czasie mają pierwszeństwo przed resztą biblioteki."""
+    nazwa: str
+    prefiks: str
+    od: date
+    do: date
+
+    def pasuje(self, nazwa_pliku: str) -> bool:
+        return nazwa_pliku.lower().startswith(self.prefiks.lower())
+
+    def trwa(self, dzien: date) -> bool:
+        return self.od <= dzien <= self.do
+
+
+@dataclass
 class Konfiguracja:
     strefa: ZoneInfo
     horyzont: int
@@ -109,6 +125,7 @@ class Konfiguracja:
     tydzien: list[WpisTygodnia]
     priorytet_do: date | None = None
     wagi: dict[str, int] = field(default_factory=dict)
+    sezony: list["Sezon"] = field(default_factory=list)
 
     def produkt(self, folder: str) -> Produkt:
         for p in self.produkty:
@@ -163,6 +180,15 @@ def konfiguracja_z_danych(dane: dict) -> Konfiguracja:
         prio = dane.get("priorytet") or {}
         priorytet_do = date.fromisoformat(prio["do"]) if prio.get("do") else None
         wagi = {k: max(1, int(v)) for k, v in (prio.get("produkty") or {}).items()}
+        sezony = []
+        for sz in dane.get("sezony") or []:
+            sezon = Sezon(sz.get("nazwa", sz["prefiks"]), sz["prefiks"],
+                          date.fromisoformat(sz["od"]), date.fromisoformat(sz["do"]))
+            if not sezon.prefiks.strip():
+                raise BladKonfiguracji(f"Sezon „{sezon.nazwa}” ma pusty prefiks.")
+            if sezon.od > sezon.do:
+                raise BladKonfiguracji(f"Sezon „{sezon.nazwa}”: data „od” jest po dacie „do”.")
+            sezony.append(sezon)
         repo_raw = dane["repo_raw"]
         if not repo_raw.endswith("/"):
             repo_raw += "/"
@@ -179,6 +205,7 @@ def konfiguracja_z_danych(dane: dict) -> Konfiguracja:
             tydzien=tydzien,
             priorytet_do=priorytet_do,
             wagi=wagi,
+            sezony=sezony,
         )
     except KeyError as e:
         raise BladKonfiguracji(f"W harmonogram.json brakuje pola {e}") from e
@@ -572,14 +599,35 @@ def preferencja_story(m: Material, slot: Slot) -> int:
     return 0 if cta == wieczor else 1
 
 
+def sezon_materialu(m: Material, konf: Konfiguracja) -> Sezon | None:
+    for sz in konf.sezony:
+        if sz.pasuje(m.nazwa):
+            return sz
+    return None
+
+
 def wybierz_material(slot: Slot, biblioteka: list[Material], uzycia: list[Uzycie],
                      konf: Konfiguracja, wykluczone: set[str] = frozenset()):
     rodzaj = RODZAJ_DLA_TYPU[slot.typ]
     blokujace = typy_blokujace(slot)
     kolejnosc = kolejnosc_produktow(uzycia, slot.kanal, typ_uzycia(slot), konf, slot.kiedy)
+    dzien = slot.kiedy.date()
+
+    def dozwolony(m: Material) -> bool:
+        sz = sezon_materialu(m, konf)
+        return sz is None or sz.trwa(dzien)
+
     kandydaci = {p: [m for m in biblioteka
-                     if m.produkt == p and m.rodzaj == rodzaj and m.klucz not in wykluczone and ma_tekst(m, slot.kanal)]
+                     if m.produkt == p and m.rodzaj == rodzaj and m.klucz not in wykluczone
+                     and ma_tekst(m, slot.kanal) and dozwolony(m)]
                  for p in kolejnosc}
+
+    # 0. Trwa sezon (harmonogram.json → "sezony"): jego nieużyte materiały mają pierwszeństwo
+    for p in kolejnosc:
+        sezonowe = [m for m in kandydaci[p]
+                    if sezon_materialu(m, konf) and not daty_uzyc(m, slot.kanal, blokujace, uzycia)]
+        if sezonowe:
+            return sezonowe[0], False, ""
 
     # 1. Nieużyte, w kolejności rotacji produktów
     for p in kolejnosc:

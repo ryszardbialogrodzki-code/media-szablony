@@ -22,6 +22,10 @@ Zasady, których pilnuje:
 - W okresie priorytetu (`"priorytet"` w `harmonogram.json`) wybrane produkty dostają więcej terminów:
   waga 2 = dwa razy częściej niż reszta. Po dacie `"do"` wszystkie produkty znów idą po równo.
   Teraz: Planer 2027 i Budżet Domowy 2027 do 15.01.2027.
+- Sezony (`"sezony"` w `harmonogram.json`): materiał, którego nazwa zaczyna się od prefiksu sezonu
+  (np. `nowyrok_01.mp4`), idzie tylko od `"od"` do `"do"` (włącznie) i w tym czasie ma pierwszeństwo
+  przed resztą. Przed i po tym okresie autopilot go pomija. Teraz: „Nowy Rok 2027”, prefiks `nowyrok_`,
+  26.12.2026–06.01.2027.
 - Nigdy nie usuwa ani nie zmienia postów, które już są w Buffer.
 
 ---
