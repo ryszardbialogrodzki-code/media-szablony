@@ -634,6 +634,35 @@
       "typ": "film",
       "data": "2026-12-24T18:00:00+01:00",
       "id_posta": "6b24366bcaecfb6710ad756b"
+    },
+    {
+      "plik": "planer-slubny/posty/02_checklista",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-21T11:00:00+01:00",
+      "id_posta": "6b25b27156327681b0c929ff",
+      "slajdy": 8
+    },
+    {
+      "plik": "planer-slubny/filmy/krotki_02.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-25T18:00:00+01:00",
+      "id_posta": "6b25b27290643a28a101a91b"
+    },
+    {
+      "plik": "planer-2027/filmy/krotki_04.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-25T18:00:00+01:00",
+      "id_posta": "6b25b27256327681b0c92a00"
+    },
+    {
+      "plik": "second-brain/filmy/krotki_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-25T18:00:00+01:00",
+      "id_posta": "6b25b273025ce1998cbe6911"
     }
   ]
 }

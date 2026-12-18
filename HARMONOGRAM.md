@@ -148,6 +148,10 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-24 12:30 | IG | reels | premium/filmy/krotki_02.mp4 |
 | 2026-12-24 18:00 | IG | reels | student-os/filmy/krotki_02.mp4 |
 | 2026-12-24 18:00 | TikTok | film | premium/filmy/krotki_02.mp4 |
+| 2026-12-21 11:00 | IG | post | planer-slubny/posty/02_checklista (8) |
+| 2026-12-25 18:00 | IG | reels | planer-slubny/filmy/krotki_02.mp4 |
+| 2026-12-25 18:00 | TikTok | film | planer-2027/filmy/krotki_04.mp4 |
+| 2026-12-25 18:00 | YT | film | second-brain/filmy/krotki_01.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
