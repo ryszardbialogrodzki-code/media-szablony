@@ -57,3 +57,23 @@ krotki_01 i krotki_03 pokazują moment 1, krotki_02 i krotki_04 moment 2, więc 
 | firma-jdg/filmy/krotki_06.mp4 | Firma JDG 2027 | 2 faktury „Zapłacona” – klienci mają zapłacić 14 268 → 11 316 → 3 936 zł, „po terminie” znika | B | POV: nikt już nie zalega | atlasaudio-trap-beat-590006 | 22,83 s | 100,0 | 7,20 s |
 | tracker-nawykow/filmy/krotki_05.mp4 | Tracker nawyków 2027 | 3 odhaczone nawyki – „2 z 5” → 3 → 4 → zielone 5/5 | A | POV: dziś pięć na pięć | nest-beatzofficial-royalty-free-fire-on-the-dancefloor-i-pop-dance-322513 | 34,79 s | 120,0 | 8,00 s |
 | tracker-nawykow/filmy/krotki_06.mp4 | Tracker nawyków 2027 | 3 odhaczone nawyki – „2 z 5” → 3 → 4 → zielone 5/5 | B | POV: wszystko na dziś odhaczone | nest-beatzofficial-royalty-free-city-euphoria-i-pop-dance-322506 | 43,46 s | 104,9 | 6,87 s |
+
+
+## Seria noworoczna (prefiks nowyrok_, tylko 26.12.2026–06.01.2027)
+
+Autopilot puszcza te pliki tylko w tym okresie i wtedy mają pierwszeństwo (harmonogram.json → "sezony"). Story: */stories/nowyrok_story.png.
+
+| Plik w repo | Produkt | Moment | Wariant | Hook | Utwór | Start utworu | BPM | Długość |
+|---|---|---|---|---|---|---|---|---|
+| tracker-nawykow/filmy/nowyrok_01.mp4 | Tracker nawyków 2027 | rosnąca seria – Czytanie „8 dni z rzędu” → „9 dni z rzędu”, tydzień 6/7 → zielone 7/7; Trening 3 → 4, Bez telefonu 1 → 2 | A | POV: dzień 9 postanowienia | nest-beatzofficial-royalty-free-fire-on-the-dancefloor-i-pop-dance-322513 | 18,79 s | 120,0 | 8,00 s |
+| tracker-nawykow/filmy/nowyrok_02.mp4 | Tracker nawyków 2027 | rosnąca seria – Czytanie „8 dni z rzędu” → „9 dni z rzędu”, tydzień 6/7 → zielone 7/7; Trening 3 → 4, Bez telefonu 1 → 2 | B | POV: nowy rok, nowa seria | nest-beatzofficial-electric-love-i-pop-dance-307825 | 46,20 s | 114,9 | 6,27 s |
+| tracker-nawykow/filmy/nowyrok_03.mp4 | Tracker nawyków 2027 | nowy nawyk – „Nowy nawyk” → „Medytacja 10 minut”, lista na dziś 2 z 5 → 2 z 6, pusty tydzień 0/7 | A | POV: wpisujesz postanowienie | prettyjohn1-future-bass-523169 | 16,63 s | 150,0 | 6,40 s |
+| tracker-nawykow/filmy/nowyrok_04.mp4 | Tracker nawyków 2027 | nowy nawyk – „Nowy nawyk” → „Medytacja 10 minut”, lista na dziś 2 z 5 → 2 z 6, pusty tydzień 0/7 | B | POV: od dziś medytujesz | aurec-minimal-house-612631 | 192,04 s | 125,2 | 7,67 s |
+| planer-2027/filmy/nowyrok_01.mp4 | Planer 2027 | koło życia – obszar „Zdrowie” 6/10 → zielone 8/10, obszar wskakuje na górę listy | A | POV: zaczynasz rok od siebie | djartmusic-romantic-eighties-jazz-295735 | 65,61 s | 123,1 | 7,80 s |
+| planer-2027/filmy/nowyrok_02.mp4 | Planer 2027 | koło życia – obszar „Zdrowie” 6/10 → zielone 8/10, obszar wskakuje na górę listy | B | POV: zdrowie na zielono | viacheslavstarostin-future-bass-future-bass-music-630819 | 154,34 s | 139,8 | 6,87 s |
+| planer-2027/filmy/nowyrok_03.mp4 | Planer 2027 | cele na cały rok – „Przeczytać 24 książki” 13% i „Wyjazd z bliskimi co kwartał” 25% dołączają do „100 treningów w roku” 12% (ze zrzutu) | A | POV: cele zamiast życzeń | nest-beatzofficial-electric-love-i-pop-dance-307825 | 24,29 s | 114,9 | 6,27 s |
+| planer-2027/filmy/nowyrok_04.mp4 | Planer 2027 | cele na cały rok – „Przeczytać 24 książki” 13% i „Wyjazd z bliskimi co kwartał” 25% dołączają do „100 treningów w roku” 12% (ze zrzutu) | B | POV: 2027 już zaplanowany | bombinsound-retro-funky-groove-lightwight-funk-622862 | 23,14 s | 122,0 | 7,87 s |
+| budzet-domowy/filmy/nowyrok_01.mp4 | Budżet Domowy 2027 | saldo po wydatku 150 zł – „Zostaje” 2 091 → 1 941 zł, „Możesz dziś wydać” 1 346 → 1 196 zł | A | POV: styczeń się spina | solarflex-hiphop-beat-old-school-boom-bap-589004 | 23,63 s | 150,0 | 6,40 s |
+| budzet-domowy/filmy/nowyrok_02.mp4 | Budżet Domowy 2027 | saldo po wydatku 150 zł – „Zostaje” 2 091 → 1 941 zł, „Możesz dziś wydać” 1 346 → 1 196 zł | B | POV: nowy rok, znasz saldo | prettyjohn1-future-bass-523169 | 67,83 s | 150,0 | 6,40 s |
+| budzet-domowy/filmy/nowyrok_03.mp4 | Budżet Domowy 2027 | rok miesiąc po miesiącu – rozwijane grupy Grudzień i Styczeń: sumy wydatków 9 909 / 9 406 / 7 758 i odłożone 3 000 / 3 000 / 3 200 (ze zrzutu) | A | POV: cały rok na oku | aurec-minimal-house-612631 | 57,64 s | 125,2 | 7,67 s |
+| budzet-domowy/filmy/nowyrok_04.mp4 | Budżet Domowy 2027 | rok miesiąc po miesiącu – rozwijane grupy Grudzień i Styczeń: sumy wydatków 9 909 / 9 406 / 7 758 i odłożone 3 000 / 3 000 / 3 200 (ze zrzutu) | B | POV: budżet wchodzi w 2027 | zephiramusic-lofi-house-611107 | 34,59 s | 120,0 | 8,00 s |
