@@ -152,6 +152,9 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-25 18:00 | IG | reels | planer-slubny/filmy/krotki_02.mp4 |
 | 2026-12-25 18:00 | TikTok | film | planer-2027/filmy/krotki_04.mp4 |
 | 2026-12-25 18:00 | YT | film | second-brain/filmy/krotki_01.mp4 |
+| 2026-12-26 12:30 | IG | reels | tracker-nawykow/filmy/nowyrok_01.mp4 |
+| 2026-12-26 18:00 | TikTok | film | tracker-nawykow/filmy/nowyrok_01.mp4 |
+| 2026-12-26 19:00 | IG | reels | planer-2027/filmy/nowyrok_01.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
