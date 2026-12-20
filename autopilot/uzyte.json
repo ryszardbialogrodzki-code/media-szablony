@@ -684,6 +684,28 @@
       "typ": "reels",
       "data": "2026-12-26T19:00:00+01:00",
       "id_posta": "6b26f967544619e160c2dc81"
+    },
+    {
+      "plik": "second-brain/posty/05_sekcje",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-23T11:00:00+01:00",
+      "id_posta": "6b284e671ade8fa540c6fe62",
+      "slajdy": 1
+    },
+    {
+      "plik": "budzet-domowy/filmy/nowyrok_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-27T18:00:00+01:00",
+      "id_posta": "6b284e681ade8fa540c6fe64"
+    },
+    {
+      "plik": "budzet-domowy/filmy/nowyrok_01.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-27T19:00:00+01:00",
+      "id_posta": "6b284e68544619e1603edce5"
     }
   ]
 }
