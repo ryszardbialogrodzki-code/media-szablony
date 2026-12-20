@@ -126,6 +126,7 @@ class Konfiguracja:
     priorytet_do: date | None = None
     wagi: dict[str, int] = field(default_factory=dict)
     sezony: list["Sezon"] = field(default_factory=list)
+    preferowane: list[str] = field(default_factory=list)
 
     def produkt(self, folder: str) -> Produkt:
         for p in self.produkty:
@@ -206,6 +207,7 @@ def konfiguracja_z_danych(dane: dict) -> Konfiguracja:
             priorytet_do=priorytet_do,
             wagi=wagi,
             sezony=sezony,
+            preferowane=[str(x).lower() for x in dane.get("preferowane_filmy") or [] if str(x).strip()],
         )
     except KeyError as e:
         raise BladKonfiguracji(f"W harmonogram.json brakuje pola {e}") from e
@@ -633,6 +635,9 @@ def wybierz_material(slot: Slot, biblioteka: list[Material], uzycia: list[Uzycie
     for p in kolejnosc:
         wolne = [m for m in kandydaci[p] if not daty_uzyc(m, slot.kanal, blokujace, uzycia)]
         if wolne:
+            if rodzaj == "film" and konf.preferowane:
+                # najpierw nowsze serie z listy "preferowane_filmy" (sort stabilny)
+                wolne.sort(key=lambda m: 0 if any(m.nazwa.lower().startswith(x) for x in konf.preferowane) else 1)
             if rodzaj == "story":
                 wolne.sort(key=lambda m: preferencja_story(m, slot))  # sort stabilny
             return wolne[0], False, ""

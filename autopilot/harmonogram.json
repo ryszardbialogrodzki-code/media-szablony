@@ -69,6 +69,8 @@
       "budzet-domowy": 2
     }
   },
+  "_preferowane_opis": "Nieużyte filmy z nazwą zaczynającą się od tych prefiksów idą przed starszymi filmami tego samego produktu.",
+  "preferowane_filmy": ["krotki_05", "krotki_06"],
   "sezony": [
     {
       "_opis": "Materiały z nazwą zaczynającą się od prefiksu (np. nowyrok_01.mp4) idą tylko w tych dniach (włącznie) i mają wtedy pierwszeństwo. Poza tym okresem autopilot ich nie używa.",

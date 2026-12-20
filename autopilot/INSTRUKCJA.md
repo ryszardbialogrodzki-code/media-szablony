@@ -26,6 +26,8 @@ Zasady, których pilnuje:
   (np. `nowyrok_01.mp4`), idzie tylko od `"od"` do `"do"` (włącznie) i w tym czasie ma pierwszeństwo
   przed resztą. Przed i po tym okresie autopilot go pomija. Teraz: „Nowy Rok 2027”, prefiks `nowyrok_`,
   26.12.2026–06.01.2027.
+- Preferowane filmy (`"preferowane_filmy"` w `harmonogram.json`): nieużyte filmy z tymi prefiksami idą
+  przed starszymi filmami tego samego produktu. Teraz: seria v2 (`krotki_05`, `krotki_06`).
 - Nigdy nie usuwa ani nie zmienia postów, które już są w Buffer.
 
 ---

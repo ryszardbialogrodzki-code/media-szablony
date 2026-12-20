@@ -403,3 +403,10 @@ def test_zly_sezon_to_czytelny_blad(konf):
     dane["sezony"] = [{"nazwa": "X", "prefiks": "x_", "od": "2027-01-06", "do": "2026-12-26"}]
     with pytest.raises(u.BladKonfiguracji):
         u.konfiguracja_z_danych(dane)
+
+
+def test_preferowane_filmy_ida_przed_starszymi(konf):
+    konf.preferowane = ["krotki_05"]
+    bib = [mat("second-brain", "film", "krotki_02"), mat("second-brain", "film", "krotki_05")]
+    m, _, _ = u.wybierz_material(slot(21, 18, "tiktok", "film"), bib, [], konf)
+    assert m.nazwa == "krotki_05.mp4"
