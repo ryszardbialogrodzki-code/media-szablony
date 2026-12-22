@@ -741,6 +741,28 @@
       "typ": "film",
       "data": "2026-12-29T18:00:00+01:00",
       "id_posta": "6b29cb45b73269c5660dc6ab"
+    },
+    {
+      "plik": "student-os/posty/03_sesja",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-25T11:00:00+01:00",
+      "id_posta": "6b2b0819a7f3c175859ea398",
+      "slajdy": 6
+    },
+    {
+      "plik": "planer-2027/filmy/nowyrok_02.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-30T18:00:00+01:00",
+      "id_posta": "6b2b081ac966e5f43cee8135"
+    },
+    {
+      "plik": "planer-2027/filmy/nowyrok_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-30T18:00:00+01:00",
+      "id_posta": "6b2b081b0e2d6912ecb6463f"
     }
   ]
 }
