@@ -706,6 +706,41 @@
       "typ": "reels",
       "data": "2026-12-27T19:00:00+01:00",
       "id_posta": "6b284e68544619e1603edce5"
+    },
+    {
+      "plik": "planer-2027/filmy/nowyrok_02.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-28T18:00:00+01:00",
+      "id_posta": "6b29cb448ce2727aa10cc5ba"
+    },
+    {
+      "plik": "planer-2027/filmy/nowyrok_01.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-28T18:00:00+01:00",
+      "id_posta": "6b29cb44b3b57be55d094fc0"
+    },
+    {
+      "plik": "budzet-domowy/filmy/nowyrok_01.mp4",
+      "kanal": "youtube",
+      "typ": "film",
+      "data": "2026-12-28T18:00:00+01:00",
+      "id_posta": "6b29cb45b3b57be55d094fc2"
+    },
+    {
+      "plik": "budzet-domowy/filmy/nowyrok_02.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2026-12-29T18:00:00+01:00",
+      "id_posta": "6b29cb458ce2727aa10cc5c3"
+    },
+    {
+      "plik": "budzet-domowy/filmy/nowyrok_02.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2026-12-29T18:00:00+01:00",
+      "id_posta": "6b29cb45b73269c5660dc6ab"
     }
   ]
 }
