@@ -166,6 +166,8 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2026-12-25 11:00 | IG | post | student-os/posty/03_sesja (6) |
 | 2026-12-30 18:00 | TikTok | film | planer-2027/filmy/nowyrok_02.mp4 |
 | 2026-12-30 18:00 | YT | film | planer-2027/filmy/nowyrok_01.mp4 |
+| 2026-12-31 12:30 | IG | reels | planer-2027/filmy/nowyrok_03.mp4 |
+| 2026-12-31 18:00 | TikTok | film | budzet-domowy/filmy/nowyrok_03.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
