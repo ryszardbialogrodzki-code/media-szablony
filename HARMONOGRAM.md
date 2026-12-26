@@ -175,6 +175,8 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2027-01-02 12:30 | IG | reels | budzet-domowy/filmy/nowyrok_04.mp4 |
 | 2027-01-02 18:00 | TikTok | film | budzet-domowy/filmy/nowyrok_04.mp4 |
 | 2027-01-02 19:00 | IG | reels | tracker-nawykow/filmy/nowyrok_02.mp4 |
+| 2026-12-27 11:00 | IG | post | planer-2027/posty/03_przeglad_tygodnia (7) |
+| 2026-12-28 11:00 | IG | post | budzet-domowy/posty/03_ile_dzis (6) |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.

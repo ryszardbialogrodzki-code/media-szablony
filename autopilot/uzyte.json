@@ -826,6 +826,22 @@
       "typ": "reels",
       "data": "2027-01-02T19:00:00+01:00",
       "id_posta": "6b2ef7fc2b0a8710740308d2"
+    },
+    {
+      "plik": "planer-2027/posty/03_przeglad_tygodnia",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-27T11:00:00+01:00",
+      "id_posta": "6b303e1137f76de5f0a78a0e",
+      "slajdy": 7
+    },
+    {
+      "plik": "budzet-domowy/posty/03_ile_dzis",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-28T11:00:00+01:00",
+      "id_posta": "6b303e12e8ca6160c7fca6c2",
+      "slajdy": 6
     }
   ]
 }
