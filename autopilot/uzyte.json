@@ -842,6 +842,28 @@
       "data": "2026-12-28T11:00:00+01:00",
       "id_posta": "6b303e12e8ca6160c7fca6c2",
       "slajdy": 6
+    },
+    {
+      "plik": "budzet-domowy/posty/04_przed_po",
+      "kanal": "instagram",
+      "typ": "post",
+      "data": "2026-12-30T11:00:00+01:00",
+      "id_posta": "6b31932531208f43e1ba40c4",
+      "slajdy": 1
+    },
+    {
+      "plik": "planer-2027/filmy/nowyrok_04.mp4",
+      "kanal": "tiktok",
+      "typ": "film",
+      "data": "2027-01-03T18:00:00+01:00",
+      "id_posta": "6b319326463a1e367897b24b"
+    },
+    {
+      "plik": "tracker-nawykow/filmy/nowyrok_03.mp4",
+      "kanal": "instagram",
+      "typ": "reels",
+      "data": "2027-01-03T19:00:00+01:00",
+      "id_posta": "6b31932665381f754b67653f"
     }
   ]
 }
