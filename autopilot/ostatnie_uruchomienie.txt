@@ -1,6 +1,6 @@
-Ostatnie uruchomienie autopilota: 2026-12-29 03:04:11 (czas polski)
+Ostatnie uruchomienie autopilota: 2026-12-30 00:54:48 (czas polski)
 Tryb: prawdziwy
-Zaplanowano: 4
+Zaplanowano: 2
 Puste sloty: 10
 Zapytania do Buffer API: 7
-Wynik: BŁĄD – Nie udało się utworzyć 1 postów – szczegóły w tabeli.
+Wynik: BŁĄD – Nie udało się utworzyć 2 postów – szczegóły w tabeli.
