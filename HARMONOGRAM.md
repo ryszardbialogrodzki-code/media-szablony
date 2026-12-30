@@ -186,6 +186,8 @@ Stories: naklejka z linkiem do produktu z grafiki. Limit Buffer free: 10 zaplano
 | 2027-01-05 18:00 | TikTok | film | tracker-nawykow/filmy/nowyrok_03.mp4 |
 | 2027-01-01 11:00 | IG | post | firma-jdg/posty/02_terminy_jdg (8) |
 | 2027-01-06 18:00 | TikTok | film | tracker-nawykow/filmy/nowyrok_04.mp4 |
+| 2027-01-07 12:30 | IG | reels | second-brain/filmy/krotki_05.mp4 |
+| 2027-01-07 18:00 | TikTok | film | student-os/filmy/krotki_05.mp4 |
 
 Niewykorzystane:
 - Posty feed SB: 03_postep (karuzela), 04_przed_po, 05_sekcje.
